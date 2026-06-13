@@ -1,0 +1,107 @@
+{
+  "artistas": [
+    {
+      "id": "1",
+      "nome": "Bad Bunny",
+      "genero": "Reggaeton / Latin",
+      "pais": "Porto Rico",
+      "streams": "18 bilhões",
+      "imagem": "https://i.scdn.co/image/ab6761610000e5eb81f47f44084e0a09b5f0fa13",
+      "descricao": "Benito Antonio Martínez Ocasio, o Bad Bunny, é um dos artistas latinos mais ouvidos do mundo. Mistura reggaeton, trap latino e experimentações sonoras únicas que transcendem fronteiras culturais.",
+      "destaque": true
+    },
+    {
+      "id": "2",
+      "nome": "Taylor Swift",
+      "genero": "Pop / Folk",
+      "pais": "Estados Unidos",
+      "streams": "22 bilhões",
+      "imagem": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8450c3581c282b1b2871248e85",
+      "descricao": "Taylor Swift é uma das artistas mais influentes da história da música. Com múltiplas reinvenções de estilo, conquistou gerações diferentes de fãs com letras autobiográficas poderosas.",
+      "destaque": true
+    },
+    {
+      "id": "3",
+      "nome": "The Weeknd",
+      "genero": "Pop / R&B",
+      "pais": "Canadá",
+      "streams": "20 bilhões",
+      "imagem": "https://i.scdn.co/image/ab6761610000e5ebc1719ac9e6a75c1c25835018",
+      "descricao": "Abel Makkonen Tesfaye revolucionou o R&B moderno com sua voz única e produções sombrias e cinematográficas. Um dos maiores nomes da música contemporânea.",
+      "destaque": true
+    },
+    {
+      "id": "4",
+      "nome": "Drake",
+      "genero": "Hip-hop / R&B",
+      "pais": "Canadá",
+      "streams": "21 bilhões",
+      "imagem": "https://i.scdn.co/image/ab6775700000ee8570dd928d108eab4eba7caf3b",
+      "descricao": "Aubrey Drake Graham é um dos rappers mais bem-sucedidos de todos os tempos. Dominou as paradas musicais por mais de uma década com estilo único que mistura rap e R&B melódico.",
+      "destaque": false
+    },
+    {
+      "id": "5",
+      "nome": "Billie Eilish",
+      "genero": "Pop / Alternativo",
+      "pais": "Estados Unidos",
+      "streams": "17 bilhões",
+      "imagem": "https://i.scdn.co/image/ab6761610000e5eb4a21b4760d2ecb7b0dcdc8da",
+      "descricao": "Billie Eilish se tornou famosa ainda adolescente e redefiniu o pop moderno. Suas letras introspectivas e produções minimalistas criadas com o irmão Finneas conquistaram uma geração inteira.",
+      "destaque": false
+    },
+    {
+      "nome": "Olivia Rodrigo",
+      "genero": "Pop / Alt-Pop",
+      "pais": "Estados Unidos",
+      "streams": "15 bilhões",
+      "imagem": "https://i.scdn.co/image/ab67616100005174b14eb4dcfd2f3858bed06e44",
+      "descricao": "Olivia Rodrigo estourou em 2021 com o álbum de estreia SOUR e rapidamente se tornou uma das vozes mais importantes da geração Z. Suas letras cruas e emocionais sobre amor e decepção conquistaram milhões ao redor do mundo.",
+      "destaque": true,
+      "id": "w48O07f"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "1",
+      "login": "admin",
+      "senha": "123",
+      "nome": "Administrador",
+      "email": "admin@meltify.com",
+      "admin": true
+    },
+    {
+      "id": "2",
+      "login": "user",
+      "senha": "123",
+      "nome": "Usuário Comum",
+      "email": "user@meltify.com",
+      "admin": false
+    },
+    {
+      "nome": "Melissa Vitor da Silva",
+      "email": "melissa.vitor09@gmail.com",
+      "login": "memelvs",
+      "senha": "123",
+      "admin": false,
+      "id": "0D7ML0y"
+    }
+  ],
+  "favoritos": [
+    {
+      "usuarioId": "0D7ML0y",
+      "artistaId": "4",
+      "id": 1
+    },
+    {
+      "usuarioId": "0D7ML0y",
+      "artistaId": "3",
+      "id": 2
+    },
+    {
+      "usuarioId": "0D7ML0y",
+      "artistaId": "w48O07f",
+      "id": 3
+    }
+  ]
+}
